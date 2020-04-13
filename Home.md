@@ -28,6 +28,8 @@ http://download.eclipse.org/efxclipse/updates-released/1.0.0/site
 
 e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたやつっぽい。
 
+インストール後再起動しないとメニュー出てこなかった　ような？？
+
 * SceneBuilder
 入れてみたけど文字化けするwww（未解決）
 
@@ -37,6 +39,9 @@ e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたや�
 前提条件：Java, Eclipse, JavaFX, Eclipseのプラグインのインストールが済んでいること
 1. JavaFXのプロジェクトを作成　→javafx.*パッケージのCEが出る
 2. ビルドパスにJFKのjdk/bin/*.jarを追加　→リビルドでCE解消
+
+ついでに
+3. 設定＞JavaFXに、SceneBuilderのパスを指定するところがある　これをやっておくと画面ソース(xml)をSceneBuilderで開けるようになる　…が、文字化けする（未解決）
 ### 実行編
 1. VM引数（実行引数じゃないよ）に以下を追加
 
