@@ -2,7 +2,7 @@
 
 ## 構築する環境
 
-Java14+Eclipse+OpenJFX
+Java14+Eclipse+OpenJFK
 
 はっきりいってめっちゃ面倒くさい
 
@@ -36,7 +36,7 @@ e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたや�
 1. JavaFXのプロジェクトを作成　→javafx.*パッケージのCEが出る
 2. ビルドパスにJFXのjdk/bin/*.jarを追加　→リビルドでCE解消
 ### 実行編
-1. 実行引数に以下を追加
+1. VM引数（実行引数じゃないよ）に以下を追加
 
 `--module-path=[jfx-jdk]/lib`
 
