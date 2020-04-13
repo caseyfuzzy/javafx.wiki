@@ -26,7 +26,7 @@ javafxのsdkとjmodsがあるけど違いがわからん。sdk必須は確実だ
 
 http://download.eclipse.org/efxclipse/updates-released/1.0.0/site
 
-e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたやつっぽい。
+e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたやつ…なのか？と勝手に想像している
 
 インストール後再起動しないとメニュー出てこなかった　ような？？
 
