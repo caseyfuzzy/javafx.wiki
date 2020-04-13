@@ -1,5 +1,3 @@
-Scene Builder 11 にて
+Scene Builder 11 にて（Oracleのやつは登録が必要らしいので使わなかった）
 
-Oracleのやつは登録が必要らしいので使わなかった
-
-解決した→
+[解決した](https://github.com/caseyfuzzy/javafx/issues/1)
