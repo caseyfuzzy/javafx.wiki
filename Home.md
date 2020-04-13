@@ -2,7 +2,9 @@
 
 ## 構築する環境
 
-Java14+Eclipse+OpenJFK
+Java14+Eclipse2020-03+OpenJFK
+
+構築時(2020/04/13)最新
 
 はっきりいってめっちゃ面倒くさい
 
