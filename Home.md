@@ -10,11 +10,13 @@ Java14+Eclipse+OpenJFX
 
 EclipseじゃなくIntelliJとかならもっと楽なのかもしれない（伝聞）
 
-## インストール手順
+## インストール（ダウンロード＆解凍）
 ### 何はなくともJavaとEclipse
 * Java JDK14
-* Eclipse IDE for Java Developers ver. 2020-03 (4.15.0)
+* Eclipse IDE for Java Developers (ver. 2020-03 (4.15.0))
+今回はWeb開発じゃないのでこっちにした
 * OpenJFK
+なんか2つあって違いがわからん。とりあえず両方DLして任意の場所に解凍
 
 ### 開発用ツール
 * Eclipseのfx開発プラグイン
@@ -26,3 +28,20 @@ e(fx)clipse をえらぶ ←singleのほうはこれを1個1個ばらしたや�
 
 * SceneBuilder
 入れてみたけど文字化けするwww（未解決）
+
+## JavaFXでの開発設定
+これがすげえ面倒くさい
+### 作成編
+前提条件：Java, Eclipse, JFX, Eclipseのプラグインのインストールが済んでいること
+1. JavaFXのプロジェクトを作成　→javafx.*パッケージのCEが出る
+2. ビルドパスにJFXのjdk/bin/*.jarを追加　→リビルドでCE解消
+### 実行編
+1. 実行引数に以下を追加
+
+`--module-path=[jfx-jdk]/lib`
+
+`--add-modules=javafx.controls,javafx.fxml`
+
+モジュールのほう、`javafx.fxml`はそれを使ってる場合　ってことは他にモジュールを使うことになったら追加しないといけない予感・・・
+
+環境変数に`PATH=[jfx-jdk]/bin`を入れるという情報も見たけどなくても動いた　binじゃなくてlibっていう説も見たけどワカリマセン
