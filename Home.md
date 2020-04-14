@@ -3,6 +3,9 @@
 初めてのJavaFX開発なので備忘録
 
 # めにゅ～
+このページのeditさぼりがち
+
+サイドバーと同期取ってない
 ## 下準備編
 * [開発＆実行環境構築](https://github.com/caseyfuzzy/javafx/wiki/開発＆実行環境構築)
 
