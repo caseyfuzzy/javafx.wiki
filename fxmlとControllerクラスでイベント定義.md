@@ -26,13 +26,29 @@ fxmlを使うプロジェクトを新規作成すると1.は勝手にできる
 
 3. メソッド定義
 上記で定義した呼び出しメソッドを書く
-これにも`@FXML`アノテーションをつけておく  
-マウスクリックイベントだったら
+これにも`@FXML`アノテーションをつけておく
 
-`  @FXML`  
-`  private Button button;`
+  
+# 例（マウスクリックイベントの場合）
+上で説明した部分だけ  
+他に必要なところは適宜補う
 
-`  @FXML`  
-`  private void click(MouseEvent aEvent) {`  
-  `    System.out.println("button click");`  
-`  }`  
+## fxml（一部）
+```
+<Scene xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.MainController">  
+...
+  <Button fx:id="button" onMouseClicked="#showStructure" />
+...
+</Scene>
+```
+
+## Javaコントローラクラス（一部）
+```
+@FXML  
+private Button button;
+
+@FXML　　
+private void click(MouseEvent event) {  
+  System.out.println("button click");  
+}  
+```
