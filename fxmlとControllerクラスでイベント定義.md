@@ -34,5 +34,5 @@ fxmlを使うプロジェクトを新規作成すると1.は勝手にできる
 
 `  @FXML`  
 `  private void click(MouseEvent aEvent) {`  
-`    System.out.println("button click");`  
+  `    System.out.println("button click");`  
 `  }`  
