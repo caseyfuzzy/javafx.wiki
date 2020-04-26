@@ -13,6 +13,12 @@ module 任意のモジュール名 {
 
 モジュール名は小文字始まりが慣例らしいです
 
+# 実行
+`java --module-path [javafx-sdk]\lib;bin --module sample/com.sample.Main`
+
+binっていうのは.classの入ってるディレクトリ（Eclipseのデフォルト設定でビルドしてるので）  
+`--module` の設定値は、モジュール名/main関数のあるクラス
+
 
 # 遭遇するエラー
 ## Eclipseで実行すると、moduleが分からん的なことをいわれる
