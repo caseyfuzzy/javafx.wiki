@@ -24,6 +24,7 @@ module 任意のモジュール名 {
 
 依存関係を調べるには、例の`jdeps`コマンドで。
 ## privateなマウスイベント関数が読めない
+> Unable to make (メソッド) accessible: module (モジュール) does not "opens (パッケージ)" to module javafx.fxml
 モジュールにするとリフレクションが無効になるらしい  
 `@FXML`の意味がなくなる…
 
