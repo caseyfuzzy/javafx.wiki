@@ -37,3 +37,7 @@ binっていうのは.classの入ってるディレクトリ（Eclipseのデフ�
 
 画面ソースのパッケージを公開する  
 module-info.javaに、`opens 画面Controllerのあるパッケージ`を追加
+
+# 課題
+* やはりJRE作成
+* exeにしたいっす
