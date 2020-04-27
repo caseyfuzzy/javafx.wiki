@@ -37,7 +37,10 @@ binっていうのは.classの入ってるディレクトリ（Eclipseのデフ�
 
 画面ソースのパッケージを公開する  
 module-info.javaに、`opens 画面Controllerのあるパッケージ`を追加
+# JRE作成
+`jlink --module-path "[JDK]\jmods;[jfx-jmods];[.classのあるところ]" --add-modules [モジュール名] --launcher start=[モジュール名]/[main()のあるクラス] --output [出力先]`
 
+できることはできるけど動かない
 # 残課題
 * やはりJRE作成
 * exeにしたいっす
