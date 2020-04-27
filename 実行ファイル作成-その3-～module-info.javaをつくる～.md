@@ -42,3 +42,4 @@ module-info.javaに、`opens 画面Controllerのあるパッケージ`を追加
 * やはりJRE作成
 * exeにしたいっす
 * コンパイル警告気になる
+* Java8, 11だと上手くいってる例を見る　14はダメなのかな～
