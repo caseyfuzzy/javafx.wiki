@@ -16,3 +16,6 @@ for (Node n : choice.getDialogPane().getChildren()) {
 ```
 
 ﾎﾝﾏｶｲﾅ
+
+ObjectPropertyは総称型なんだけど、指定する型わかんなかったっす。  
+そこまで頑張る気力もない
