@@ -7,7 +7,7 @@ for (Node n : choice.getDialogPane().getChildren()) {
     ButtonBar buttonBar = (ButtonBar) n;  
     for (Node buttons : buttonBar.getButtons()) {  
         // "javafx.scene.control.ButtonBar.ButtonData" らしい  
-        Object object = buttons.getProperties().get(ButtonBar.ButtonData.class.getPackage().getName());  
+        Object object = buttons.getProperties().get(ButtonBar.ButtonData.class.getCanonicalName());  
         if (((ObjectProperty) object).getValue().equals(ButtonBar.ButtonData.CANCEL_CLOSE)) {  
             ((Button) buttons).setText("やっぱやめた！");  
         }  
@@ -19,3 +19,5 @@ for (Node n : choice.getDialogPane().getChildren()) {
 
 ObjectPropertyは総称型なんだけど、指定する型わかんなかったっす。  
 そこまで頑張る気力もない
+
+`ButtonBar.ButtonData.class.getName()` にしちゃうと、`javafx.scene.control.ButtonBar$ButtonData` とピリオドがドルマークになっちゃうのでダメです
